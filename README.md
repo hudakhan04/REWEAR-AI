@@ -7,7 +7,8 @@ ReWear AI is a sustainable fashion project that aims to encourage responsible cl
 ---
 
 ## 👤 Project Information
-
+**Fellow Name :** Huda Jabbar
+**hudajabbar7474@gmail.com**
 **Project Name:** ReWear AI  
 **Program:** AICW Fellowship 2026  
 **Organisation:** Edunet Foundation  
