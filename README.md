@@ -18,6 +18,16 @@ ReWear AI is a sustainable fashion project that aims to encourage responsible cl
 
 ---
 
+## 🌐 Live Project Preview
+
+Explore the ReWear AI prototype here:
+
+**[Visit ReWear AI – Live Website](https://hudakhan04.github.io/REWEAR-AI/)**
+
+**GitHub Repository:** https://github.com/hudakhan04/REWEAR-AI
+
+---
+
 ## 🎯 Problem Statement
 
 The fast fashion industry encourages frequent clothing purchases, leading to excessive textile waste and unnecessary consumption. Many people leave clothes unused or discard them because they are outdated or they lack ideas to restyle them.
