@@ -32,8 +32,6 @@ ReWear AI aims to address this issue through an AI-assisted platform that sugges
 - **Donation & Exchange:** Encourage clothing circulation and reuse.
 - **Sustainable Choices:** Promote mindful and responsible fashion consumption.
 
-*Note: These are proposed platform features; AI-powered recommendations are part of the project concept.*
-
 ---
 
 ## 🛠️ Tools & Technologies
